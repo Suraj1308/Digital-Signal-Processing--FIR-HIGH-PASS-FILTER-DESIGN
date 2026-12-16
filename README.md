@@ -44,6 +44,6 @@ plot(w/pi,abs(h),'blue');
 <img width="696" height="612" alt="image" src="https://github.com/user-attachments/assets/357606b0-fcd4-41bd-afcd-c795abb3dfd5" />
 
 ## RESULT:
-<img width="4080" height="2288" alt="image" src="https://github.com/user-attachments/assets/c147c2be-d101-4ff6-acbb-7dfaf968fc9b" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/75e2ad92-f09d-4093-819f-6aa2c98d23c1" />
 
 
