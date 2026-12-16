@@ -27,22 +27,22 @@ wc=input('enter the value of cut off frequency');
 N=input('enter the value of filter'); 
 alpha=(N-1)/2; 
 eps=0.001; 
-%Low Pass Filter Coefficient
+%High Pass Filter Coefficient
 n=0:1:N-1; 
-hd=sin(wc*(n-alpha+eps))./(pi*(n-alpha+eps))
+hd=sin(wc*(n-alpha+eps))-sin((n-alpha+eps)./(pi*(n-alpha+eps))
 %Blackman Window Sequence  
 n=0:1:N-1;  
 wh=0.42-0.5*cos((2*pi*n)/(N-1))+0.08*cos((4*pi*n)/(N-1)) 
 hn=hd.*wh 
-% Plot the Low Pass Filter with Blackman Window Technique
+% Plot the high Pass Filter with Blackman Window Technique
 w=0:0.01:pi; 
 h=freqz(hn,1,w); 
 plot(w/pi,abs(h),'blue');
 ```
 
 ## OUTPUT:
-<img width="616" height="498" alt="image" src="https://github.com/user-attachments/assets/629e81f6-5ef9-4d38-a66e-bb3c3ea3a3fe" />
-
+<img width="696" height="612" alt="image" src="https://github.com/user-attachments/assets/357606b0-fcd4-41bd-afcd-c795abb3dfd5" />
 
 ## RESULT:
-<img width="1737" height="720" alt="image" src="https://github.com/user-attachments/assets/4f0f288a-835b-41a1-969a-863d1be89fad" />
+<img width="696" height="612" alt="image" src="https://github.com/user-attachments/assets/5a7b9a82-307d-4464-8e32-e34e584c8c08" />
+
